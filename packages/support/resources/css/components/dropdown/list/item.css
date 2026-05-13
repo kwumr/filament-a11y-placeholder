@@ -62,5 +62,5 @@
 }
 
 .fi-dropdown-list-item-badge-placeholder {
-    @apply flex items-center text-gray-500 dark:text-gray-500;
+    @apply flex items-center text-gray-500 dark:text-gray-300;
 }
